@@ -22,7 +22,7 @@
     "alias": "my-key-alias"
   },
   "appVersionName": "10",
-  "appVersionCode": 14,
+  "appVersionCode": 16,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://my-apprenticeship.apprenticeships.education.gov.uk/manifest.json",
@@ -35,7 +35,7 @@
   "isChromeOSOnly": false,
   "isMetaQuest": false,
   "fullScopeUrl": "https://my-apprenticeship.apprenticeships.education.gov.uk/",
-  "minSdkVersion": 21,
+  "minSdkVersion": 24,
   "orientation": "default",
   "fingerprints": [],
   "additionalTrustedOrigins": [],
