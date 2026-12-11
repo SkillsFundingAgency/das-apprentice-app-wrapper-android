@@ -55,9 +55,9 @@ android {
     namespace "uk.gov.education.myapprenticeship"
     defaultConfig {
         applicationId "uk.gov.education.myapprenticeship"
-        minSdkVersion 21
-        targetSdkVersion 35
-        versionCode 13
+        minSdkVersion 24
+        targetSdkVersion 36
+        versionCode 16
         versionName "10"
 
         // The name for the application
@@ -76,12 +76,12 @@ android {
             // The URL the Web Manifest for the Progressive Web App that the TWA points to. This
             // is used by Chrome OS and Meta Quest to open the Web version of the PWA instead of
             // the TWA, as it will probably give a better user experience for non-mobile devices.
-            resValue "string", "webManifestUrl", 'https://pp-apprentice-app.apprenticeships.education.gov.uk/manifest.json'
+            resValue "string", "webManifestUrl", 'https://my-apprenticeship.apprenticeships.education.gov.uk/manifest.json'
         
 
         
             // This is used by Meta Quest.
-            resValue "string", "fullScopeUrl", 'https://pp-apprentice-app.apprenticeships.education.gov.uk/'
+            resValue "string", "fullScopeUrl", 'https://my-apprenticeship.apprenticeships.education.gov.uk/'
         
 
         
@@ -208,6 +208,6 @@ repositories {
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     
-        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.6.2'
+        implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
     
 }
